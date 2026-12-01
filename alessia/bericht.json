@@ -1,6 +1,6 @@
 {
- "am": "2026-11-30T10:13:13Z",
+ "am": "2026-12-01T10:13:37Z",
  "soll": 1,
- "ist": 1,
- "text": "Solo-Foto gepostet (webhook accepted 200), Monday Light Moka-Kanne vor Sonnenaufgang; Figur gegen Sheet geprüft: ok"
+ "ist": 0,
+ "text": "Nicht gepostet: Replicate meldet 'Kein Guthaben' (gpt-image-2 und Ausweichmodell nano-banana-pro), kein Bild erzeugt; Guthaben aufladen."
 }

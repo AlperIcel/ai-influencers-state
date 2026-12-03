@@ -1,6 +1,6 @@
 {
- "am": "2026-12-02T10:11:43Z",
+ "am": "2026-12-03T10:15:52Z",
  "soll": 1,
- "ist": 0,
- "text": "Nicht gepostet: Replicate meldet Kein Guthaben (gpt-image-2 zweimal, nano-banana-pro Ausweich ebenfalls), kein Bild erzeugt, Figur nicht geprueft"
+ "ist": 1,
+ "text": "Solo-Foto gepostet (webhook accepted 200), Bäckerei-Croissant; Figur gegen Sheet geprüft: ok (2. Versuch)"
 }

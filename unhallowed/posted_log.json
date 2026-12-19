@@ -1,0 +1,37 @@
+{
+  "kanal": "Unhallowed Files",
+  "posted": [
+    {
+      "folge": 1,
+      "id": "f1_s1_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-19T12:00",
+      "link": "https://www.instagram.com/reel/DhIJj3aBT4z/",
+      "post_id": "18697464487016348"
+    },
+    {
+      "folge": 1,
+      "id": "f1_s1_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-19T12:00",
+      "link": "https://www.youtube.com/shorts/V6JEsflWDag",
+      "post_id": "V6JEsflWDag"
+    },
+    {
+      "folge": 1,
+      "id": "f1_s3_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-18T22:30",
+      "link": "https://www.instagram.com/reel/DhGyn4tTFsH/",
+      "post_id": null
+    },
+    {
+      "folge": 1,
+      "id": "f1_s3_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-18T22:30",
+      "link": "https://youtube.com/shorts/PKeS5-FLt9I",
+      "post_id": null
+    }
+  ]
+}

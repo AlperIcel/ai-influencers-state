@@ -19,6 +19,22 @@
     },
     {
       "folge": 1,
+      "id": "f1_s2_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-19T19:00",
+      "link": "https://www.instagram.com/reel/DhI5s4MMyNa/",
+      "post_id": "18066132752546683"
+    },
+    {
+      "folge": 1,
+      "id": "f1_s2_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-19T19:00",
+      "link": "https://www.youtube.com/shorts/UKNaLDGB9F4",
+      "post_id": "UKNaLDGB9F4"
+    },
+    {
+      "folge": 1,
       "id": "f1_s3_ig",
       "plattform": "instagram",
       "termin": "2026-12-18T22:30",
@@ -32,6 +48,22 @@
       "termin": "2026-12-18T22:30",
       "link": "https://youtube.com/shorts/PKeS5-FLt9I",
       "post_id": null
+    },
+    {
+      "folge": 1,
+      "id": "f1_lang_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-20T19:00",
+      "link": "https://www.instagram.com/reel/DhLecQhBSec/",
+      "post_id": "18461871940134849"
+    },
+    {
+      "folge": 1,
+      "id": "f1_lang_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-20T19:00",
+      "link": "https://www.youtube.com/shorts/dCGvS5xj02I",
+      "post_id": "dCGvS5xj02I"
     }
   ]
 }

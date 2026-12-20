@@ -44,11 +44,25 @@
       "post_id": "17958691326319540"
     },
     {
+      "folge": 2,
+      "id": "l2_jaeger",
+      "termin": "2026-12-20T19:00",
+      "link": "https://www.instagram.com/reel/DhLf2vtIa7B/",
+      "post_id": "18157684228551857"
+    },
+    {
       "folge": 1,
       "id": "l1_zombie_pilz_teaser",
       "termin": "2026-12-12T19:00",
       "link": "https://www.instagram.com/reel/Dg25iDpBEfw/",
       "post_id": "18156671314545831"
+    },
+    {
+      "folge": 2,
+      "id": "l2_jaeger_teaser",
+      "termin": "2026-12-19T19:00",
+      "link": "https://www.instagram.com/reel/DhI7BBwhHNA/",
+      "post_id": "17967414900253980"
     }
   ]
 }

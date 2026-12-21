@@ -64,6 +64,22 @@
       "termin": "2026-12-20T19:00",
       "link": "https://www.youtube.com/shorts/dCGvS5xj02I",
       "post_id": "dCGvS5xj02I"
+    },
+    {
+      "folge": 2,
+      "id": "f2_s1_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-21T19:00",
+      "link": "https://www.instagram.com/reel/DhODOXXMqSX/",
+      "post_id": "18120739541328965"
+    },
+    {
+      "folge": 2,
+      "id": "f2_s1_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-21T19:00",
+      "link": "https://youtube.com/shorts/U3R0k2kU7h4",
+      "post_id": "U3R0k2kU7h4"
     }
   ]
 }

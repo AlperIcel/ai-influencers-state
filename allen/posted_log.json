@@ -1,7 +1,6 @@
 {
- "day_count": 84,
+ "day_count": 85,
  "posted": [
-  "subject_001_yellow_leaf",
   "sorry_to_furniture",
   "dog_conversation",
   "fridge_reopening",
@@ -15,7 +14,8 @@
   "condiment_museum",
   "junk_drawer",
   "five_more_minutes",
-  "stretch_noise"
+  "stretch_noise",
+  "missed_delivery_slip"
  ],
- "last_post_date": "2026-12-18"
+ "last_post_date": "2026-12-21"
 }

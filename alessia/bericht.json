@@ -1,6 +1,6 @@
 {
- "am": "2026-12-18T10:13:58Z",
+ "am": "2026-12-21T10:14:52Z",
  "soll": 1,
- "ist": 1,
- "text": "Solo-Foto gepostet (webhook accepted 200), Brouwersgracht-Kaffee-Szene, Figur gegen Sheet geprüft: ok"
+ "ist": 0,
+ "text": "Nicht gepostet: Bildprüfung (Opus-Subagent) 3 Versuche abgelehnt (Moka-Kanne/Hände, Hände/Augen, Henkeltasse/Haarfarbe), Figur gegen Sheet nicht sauber"
 }

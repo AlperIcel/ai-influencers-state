@@ -1,6 +1,6 @@
 {
- "am": "2026-12-21T10:11:28Z",
+ "am": "2026-12-22T10:11:10Z",
  "soll": 1,
- "ist": 1,
- "text": "Reel: Humans get a slip saying they missed a delivery. They were home. (Day 85, missed_delivery_slip, webhook accepted 200; Figur gegen Sheet geprüft: ok; Bild 2 Versuche, erster wegen lesbarer Schrift abgelehnt; ohne Stimme, ElevenLabs 401)"
+ "ist": 0,
+ "text": "Nicht gepostet (Reel, Day 86, Thema sun_chasing): Figur-QC zweimal durchgefallen (V1 Haut an Armen/Beinen abweichend, V2 nur 4 Finger je Hand und Kopf in Hook-Zone); Bild-URLs: https://replicate.delivery/xezq/4bQGBZjA1KpLEddpdaeUx0U7CJtazDEEjF4LRLAK1qaX8ftXA/tmph2tmkljt.jpeg und https://replicate.delivery/xezq/QInXf4iX08WSOye1OeSBehJQbfMvS0f9XzSOBpxMSMWiieftXA/tmp8kvjcxd0.jpeg"
 }

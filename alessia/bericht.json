@@ -1,6 +1,6 @@
 {
- "am": "2026-12-21T10:14:52Z",
+ "am": "2026-12-22T10:19:50Z",
  "soll": 1,
- "ist": 0,
- "text": "Nicht gepostet: Bildprüfung (Opus-Subagent) 3 Versuche abgelehnt (Moka-Kanne/Hände, Hände/Augen, Henkeltasse/Haarfarbe), Figur gegen Sheet nicht sauber"
+ "ist": 1,
+ "text": "Karussell gepostet (webhook accepted 200), Thema: ein ruhiger Dezember-Sonntag; Figur gegen Sheet geprüft: ok (Opus-Subagent, Bild 2 im 3. Versuch)"
 }

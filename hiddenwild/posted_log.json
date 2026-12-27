@@ -52,10 +52,24 @@
     },
     {
       "folge": 3,
+      "id": "l3_nach_regen",
+      "termin": "2026-12-27T19:00",
+      "link": "https://www.instagram.com/reel/DhdhdLvCImI/",
+      "post_id": "18128827883060853"
+    },
+    {
+      "folge": 3,
       "id": "l3_nach_regen_s3",
       "termin": "2026-12-21T19:00",
       "link": "https://www.instagram.com/reel/DhOEnEwRzKq/",
       "post_id": "18143748346640468"
+    },
+    {
+      "folge": 3,
+      "id": "l3_nach_regen_s4",
+      "termin": "2026-12-23T19:00",
+      "link": "https://www.instagram.com/reel/DhTOOg6u6OQ/",
+      "post_id": "18463086088124178"
     },
     {
       "folge": 1,
@@ -70,6 +84,13 @@
       "termin": "2026-12-19T19:00",
       "link": "https://www.instagram.com/reel/DhI7BBwhHNA/",
       "post_id": "17967414900253980"
+    },
+    {
+      "folge": 3,
+      "id": "l3_nach_regen_teaser",
+      "termin": "2026-12-25T19:00",
+      "link": "https://www.instagram.com/reel/DhYXywvS9ON/",
+      "post_id": "17909713833577021"
     }
   ]
 }

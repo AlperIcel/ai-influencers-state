@@ -80,6 +80,54 @@
       "termin": "2026-12-21T19:00",
       "link": "https://youtube.com/shorts/U3R0k2kU7h4",
       "post_id": "U3R0k2kU7h4"
+    },
+    {
+      "folge": 2,
+      "id": "f2_s2_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-23T19:00",
+      "link": "https://www.instagram.com/reel/DhTMzlWBWWP/",
+      "post_id": "18611554255069893"
+    },
+    {
+      "folge": 2,
+      "id": "f2_s2_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-23T19:00",
+      "link": "https://youtube.com/shorts/BmwIINRYE-U",
+      "post_id": "BmwIINRYE-U"
+    },
+    {
+      "folge": 2,
+      "id": "f2_s3_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-25T19:00",
+      "link": "https://www.instagram.com/reel/DhYWZhwK4r8/",
+      "post_id": "17930820273200517"
+    },
+    {
+      "folge": 2,
+      "id": "f2_s3_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-25T19:00",
+      "link": "https://youtube.com/shorts/HKq6kM0LTWY",
+      "post_id": "HKq6kM0LTWY"
+    },
+    {
+      "folge": 2,
+      "id": "f2_lang_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-27T19:00",
+      "link": "https://www.instagram.com/reel/DhdgAeLBFxA/",
+      "post_id": "18658879522032997"
+    },
+    {
+      "folge": 2,
+      "id": "f2_lang_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-27T19:00",
+      "link": "https://youtube.com/watch?v=TbO6RfJ4PX0",
+      "post_id": "TbO6RfJ4PX0"
     }
   ]
 }

@@ -128,6 +128,22 @@
       "termin": "2026-12-27T19:00",
       "link": "https://youtube.com/watch?v=TbO6RfJ4PX0",
       "post_id": "TbO6RfJ4PX0"
+    },
+    {
+      "folge": 3,
+      "id": "f3_s1_ig",
+      "plattform": "instagram",
+      "termin": "2026-12-28T19:00",
+      "link": "https://www.instagram.com/reel/DhgEyBZtuLG/",
+      "post_id": "18109094216219993"
+    },
+    {
+      "folge": 3,
+      "id": "f3_s1_yt",
+      "plattform": "youtube",
+      "termin": "2026-12-28T19:00",
+      "link": "https://youtube.com/shorts/lR9k7rtY_XM",
+      "post_id": "lR9k7rtY_XM"
     }
   ]
 }

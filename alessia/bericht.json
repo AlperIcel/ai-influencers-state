@@ -1,6 +1,6 @@
 {
- "am": "2026-12-28T10:12:12Z",
+ "am": "2026-12-29T10:21:33Z",
  "soll": 1,
- "ist": 1,
- "text": "Solo-Foto gepostet (webhook accepted 200), Monday Light Moka-Kanne in der Küche; Figur gegen Sheet geprüft: ok (Opus-Subagent, Haarlänge wegen Dutt nicht voll belegbar)"
+ "ist": 0,
+ "text": "Nicht gepostet: Karussell-Bildprüfung - Bild 2 und 4 nach 2 Neugenerierungen weiter abgelehnt (Anatomie/Objektfehler); Figur gegen Sheet geprüft: ok (Identität in allen Bildern ok); Thema Zwischen-den-Feiertagen-Tag, Log unverändert"
 }
